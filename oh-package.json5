@@ -1,0 +1,9 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "flags",
+  "version": "1.0.0",
+  "description": "立个 Flag · 校园自律契约自习室",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

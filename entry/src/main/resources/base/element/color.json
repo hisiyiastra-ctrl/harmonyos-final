@@ -1,0 +1,22 @@
+{
+  "color": [
+    { "name": "paper", "value": "#FBF4E6" },
+    { "name": "paper_deep", "value": "#F4E9D3" },
+    { "name": "surface", "value": "#FFFFFF" },
+    { "name": "ink", "value": "#1D1B16" },
+    { "name": "ink_2", "value": "#5F594D" },
+    { "name": "ink_3", "value": "#A49A87" },
+    { "name": "line", "value": "#EADDC4" },
+    { "name": "accent", "value": "#F0532F" },
+    { "name": "accent_press", "value": "#D24322" },
+    { "name": "accent_soft", "value": "#FDE5DB" },
+    { "name": "sun", "value": "#FFC24B" },
+    { "name": "sun_soft", "value": "#FFF0CC" },
+    { "name": "success", "value": "#2E7D5B" },
+    { "name": "success_soft", "value": "#DDF0E4" },
+    { "name": "danger", "value": "#C0392B" },
+    { "name": "danger_soft", "value": "#F8E0DB" },
+    { "name": "gold", "value": "#D9A21B" },
+    { "name": "gold_soft", "value": "#F8EFD4" }
+  ]
+}

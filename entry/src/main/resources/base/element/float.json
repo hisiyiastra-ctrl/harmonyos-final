@@ -1,0 +1,33 @@
+{
+  "float": [
+    { "name": "page_padding", "value": "20vp" },
+    { "name": "card_radius", "value": "24vp" },
+    { "name": "btn_radius", "value": "16vp" },
+    { "name": "tag_radius", "value": "12vp" },
+    { "name": "pill_radius", "value": "999vp" },
+    { "name": "gap_xs", "value": "4vp" },
+    { "name": "gap_s", "value": "8vp" },
+    { "name": "gap_m", "value": "12vp" },
+    { "name": "gap_l", "value": "16vp" },
+    { "name": "gap_xl", "value": "24vp" },
+    { "name": "gap_xxl", "value": "32vp" },
+    { "name": "btn_height", "value": "52vp" },
+    { "name": "input_height", "value": "48vp" },
+    { "name": "chip_height", "value": "34vp" },
+    { "name": "nav_height", "value": "56vp" },
+    { "name": "font_display", "value": "40fp" },
+    { "name": "font_h1", "value": "26fp" },
+    { "name": "font_h2", "value": "20fp" },
+    { "name": "font_title", "value": "17fp" },
+    { "name": "font_body", "value": "15fp" },
+    { "name": "font_sub", "value": "13fp" },
+    { "name": "font_cap", "value": "11fp" },
+    { "name": "font_num_xl", "value": "48fp" },
+    { "name": "font_num", "value": "28fp" },
+    { "name": "font_nav", "value": "10fp" },
+    { "name": "cover_height", "value": "172vp" },
+    { "name": "ring_size", "value": "220vp" },
+    { "name": "avatar", "value": "24vp" },
+    { "name": "login_top", "value": "80vp" }
+  ]
+}
