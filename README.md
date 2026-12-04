@@ -1,5 +1,5 @@
 # 立个 Flag
 
-校园自律契约。包名 `com.swut.flags`，Stage 模型。用 DevEco Studio 打开本仓库根目录。
+校园自律契约。HarmonyOS NEXT 应用，包名 `com.swut.flags`。
 
-登录时选定学校，列表只显示本校。首页「下一局」用打卡时间减去当前时间，挑出还没过点、而且最近的那一局。接口超时或返回不成功时使用本地数据。
+用 DevEco Studio 打开本仓库根目录。
