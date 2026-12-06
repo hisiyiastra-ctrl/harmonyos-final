@@ -208,3 +208,4 @@ struct PublishPage {
     router.back();
   }
 }
+// 发布出去的契约写上当前学校。
