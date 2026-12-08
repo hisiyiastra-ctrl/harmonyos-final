@@ -1,14 +1,1 @@
-{
-  "code": 0,
-  "msg": "ok",
-  "data": {
-    "list": [
-      { "id": "sch_swut", "name": "山东外国语职业技术大学", "city": "日照" },
-      { "id": "sch_rz", "name": "日照职业技术大学", "city": "日照" },
-      { "id": "sch_sl", "name": "山东水利职业学院", "city": "日照" },
-      { "id": "sch_qd", "name": "青岛职业技术学院", "city": "青岛" },
-      { "id": "sch_wf", "name": "潍坊职业学院", "city": "潍坊" },
-      { "id": "sch_jn", "name": "济南职业学院", "city": "济南" }
-    ]
-  }
-}
+{"code":0,"msg":"ok","data":{"list":[{"id":"sch_swut","name":"山东外国语职业技术大学","city":"日照"},{"id":"sch_rz","name":"日照职业技术大学","city":"日照"},{"id":"sch_sl","name":"山东水利职业学院","city":"日照"},{"id":"sch_qd","name":"青岛职业技术学院","city":"青岛"},{"id":"sch_wf","name":"潍坊职业学院","city":"潍坊"},{"id":"sch_jn","name":"济南职业学院","city":"济南"}]}}
