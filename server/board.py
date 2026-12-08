@@ -54,7 +54,19 @@ class H(BaseHTTPRequestHandler):
             return {}
 
     def do_GET(self):
-        name = self.path.split("?")[0].rsplit("/", 1)[-1]
+        path = self.path.split("?")[0]
+        if path in ("/", "/index.html"):
+            html_path = os.path.join(D, "index.html")
+            if os.path.exists(html_path):
+                with open(html_path, "rb") as handle:
+                    raw = handle.read()
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(raw)))
+                self.end_headers()
+                self.wfile.write(raw)
+                return
+        name = path.rsplit("/", 1)[-1]
         if name not in ("pacts.json", "posts.json", "schools.json"):
             self.sendj(404, {"code": 404, "msg": "no"})
             return
