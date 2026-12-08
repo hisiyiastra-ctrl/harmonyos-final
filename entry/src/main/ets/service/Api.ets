@@ -59,7 +59,7 @@ export class Api {
     }
   }
 
-  static ping(path: string, body: string): void {
+  static push(path: string, body: string): void {
     HttpUtil.request(path, http.RequestMethod.POST, body).then(() => {
     });
   }

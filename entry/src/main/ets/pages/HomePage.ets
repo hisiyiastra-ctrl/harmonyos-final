@@ -399,7 +399,11 @@ struct HomePage {
 
   private load(): void {
     Api.loadBundle().then((bundle: Bundle) => {
-      if (!this.store.dirty) {
+      if (!bundle.offline) {
+        this.store.items = bundle.pacts;
+        this.store.posts = bundle.posts;
+        this.store.dirty = false;
+      } else if (!this.store.dirty) {
         this.store.items = bundle.pacts;
         this.store.posts = bundle.posts;
       } else {

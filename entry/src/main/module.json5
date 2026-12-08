@@ -32,6 +32,12 @@
         ]
       }
     ],
+    "metadata": [
+      {
+        "name": "ohos.ability.network.security_config",
+        "resource": "$profile:network_config"
+      }
+    ],
     "requestPermissions": [
       {
         "name": "ohos.permission.INTERNET"

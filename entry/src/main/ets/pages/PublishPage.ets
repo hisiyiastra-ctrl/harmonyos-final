@@ -200,7 +200,7 @@ struct PublishPage {
     this.store.items = next;
     this.store.dirty = true;
     Store.savePact(pact);
-    Api.ping('pacts.json', '{"action":"create"}');
+    Api.push('pacts.json', JSON.stringify(pact));
     showToast($r('app.string.publish_ok'));
     const version = AppStorage.get<number>('dataVersion');
     AppStorage.set('dataVersion', (version === undefined ? 0 : version) + 1);
@@ -208,5 +208,3 @@ struct PublishPage {
     router.back();
   }
 }
-// 发布出去的契约写上当前学校。
-// 经期限制剧烈运动时，这一页会拦住。
