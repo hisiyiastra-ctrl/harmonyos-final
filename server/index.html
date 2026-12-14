@@ -178,18 +178,18 @@ body.all #hint{display:none}
     <div class="washi"></div>
     <div style="font-size:19px;color:var(--ink-3);font-weight:700;letter-spacing:3px">小组成员</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-top:18px;font-size:24px;font-weight:600">
-      <div>成员 A</div>
-      <div style="color:var(--ink-3)">成员 B</div>
-      <div style="color:var(--ink-3)">成员 C</div>
-      <div style="color:var(--ink-3)">成员 D</div>
-      <div style="color:var(--ink-3)">成员 E</div>
-      <div style="color:var(--ink-3)">成员 F</div>
+      <div>王思懿</div>
+      <div style="color:var(--ink-3)">陆佳豪</div>
+      <div style="color:var(--ink-3)">栾大卫</div>
+      <div style="color:var(--ink-3)">张龙鑫</div>
+      <div style="color:var(--ink-3)">赵人杰</div>
+      <div style="color:var(--ink-3)">刘尧</div>
     </div>
     <div class="perf"></div>
     <div style="display:flex;justify-content:space-between;align-items:flex-end">
       <div>
-        <div style="font-size:19px;color:var(--ink-3);font-weight:700;letter-spacing:3px">指导老师</div>
-        <div style="font-size:26px;font-weight:700;margin-top:8px;color:var(--ink-3)">待填</div>
+        <div style="font-size:19px;color:var(--ink-3);font-weight:700;letter-spacing:3px">汇报人</div>
+        <div style="font-size:26px;font-weight:700;margin-top:8px">王思懿</div>
       </div>
       <div style="text-align:right">
         <div style="font-size:19px;color:var(--ink-3);font-weight:700;letter-spacing:3px">汇报日期</div>
@@ -204,20 +204,19 @@ body.all #hint{display:none}
   </div>
 
   <aside class="notes">
-    <h4>第 1 页 · 40 秒</h4>
-    <p>各位老师好，我们组做的是「立个 Flag · 校园自律契约自习室」，一款 HarmonyOS 原生应用，全项目用 ArkTS 写，Stage 模型，API 12。</p>
-    <p>它解决的问题很具体：<b>光靠决心坚持不下来</b>。所以我们让用户先交一笔保证金，和同校同学签一份契约，到点打卡；通关了保证金原路退回，违约了这笔钱转为督学服务费，并且会在本校广场播报出来。</p>
-    <p>接下来我按「痛点 → 定位 → 功能 → 流程 → 架构 → 技术点 → 难点 → 合规 → 分工」讲，全程大概八分钟，中间会开模拟器演示。</p>
+    <h4>第 1 页 · 30 秒</h4>
+    <p>各位老师好，我们组做的是「立个 Flag」，一个校园自律契约 App，HarmonyOS 原生开发，ArkTS 写，Stage 模型，API 12。</p>
+    <p>一句话说清它干什么：<b>选好学校，加入本校的自律契约，每天到点打卡，结束时看结算。</b>下面我按为什么做、怎么用、技术架构、遇到的问题、分工这个顺序讲，中间开模拟器演示。</p>
   </aside>
 </section>
 
 <!-- ================= 2 痛点与选题 ================= -->
 <section class="slide" data-t="痛点与选题">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>02</b> / 10</div>
+  <div class="pageno"><b>02</b> / 9</div>
   <div class="head">
     <span class="kicker">选题</span>
-    <h1>为什么现有的自律 App <em>不管用</em></h1>
+    <h1>自律这件事，<em>难在哪</em></h1>
     <div class="sub">我们把市面上的自律产品拆成三个环节，发现每一环都在漏人。</div>
   </div>
   <div class="body" style="top:352px">
@@ -304,22 +303,19 @@ body.all #hint{display:none}
   </div>
   <div class="foot">痛点 → 解法</div>
   <aside class="notes">
-    <h4>第 2 页 · 50 秒</h4>
-    <p>我们先想清楚一件事：为什么现有的自律 App 不管用。拆成三个环节，每一环都在漏人。</p>
-    <p>第一，<b>立了 Flag 第二天就黄</b>。拖延不是缺决心，是缺代价——没做成没有任何损失，人自然就拖了。</p>
-    <p>第二，<b>虚拟勋章不痛</b>。主流自习室给的是正激励：勋章、时长、猫粮。断签只是少个徽章，损失感接近于零。</p>
-    <p>第三，<b>陌生人没有压力</b>。全网随机匹配的自习室，你不知道对面是谁，违约了没人认识你。</p>
-    <p>所以我们的解法是两条腿走路：<b>真保证金</b>制造损失厌恶，<b>同校圈</b>制造社交压力。这两条合起来，才真正逼得住人。</p>
+    <h4>第 2 页 · 40 秒</h4>
+    <p>先说为什么做这个。立 Flag 坚持不下来，原因就三个：<b>没做成没有代价</b>，拖了就拖了；虚拟勋章不痛，断签只是少个徽章；陌生人之间没有压力，违约了没人认识你。</p>
+    <p>所以我们的解法是两条：用一笔<b>保证金</b>制造代价，用<b>同校同学</b>制造社交压力。后面所有功能都是围绕这两条做的。</p>
   </aside>
 </section>
 
 <!-- ================= 3 产品定位 ================= -->
 <section class="slide" data-t="产品定位">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>03</b> / 10</div>
+  <div class="pageno"><b>03</b> / 9</div>
   <div class="head">
     <span class="kicker">定位</span>
-    <h1>我们站在两个阵营的<em>交叉盲区</em></h1>
+    <h1>我们的想法：<em>同校同学互相盯</em></h1>
     <div class="sub">现有产品分裂成两派：一派有约束但没有圈子，一派有圈子但没有约束。</div>
   </div>
   <div class="body" style="top:348px">
@@ -394,22 +390,19 @@ body.all #hint{display:none}
   </div>
   <div class="foot">与三类竞品的差异</div>
   <aside class="notes">
-    <h4>第 3 页 · 50 秒</h4>
-    <p>再看定位。现有产品其实分裂成两个互不交集的阵营。</p>
-    <p>一派是<b>纯自习室和打卡工具</b>，像 CoStudy、番茄 ToDo：全国通吃，但约束力极弱，惩罚只是扣虚拟道具，而且对面都是陌生人。</p>
-    <p>另一派是<b>高校垂直平台</b>，像超级课程表：有同校圈子，但它是教务工具，完全没有约束机制。</p>
-    <p>也就是说，<b>有约束的没圈子，有圈子的没约束</b>，中间这块是盲区。我们就切在这里：真实保证金 + 同校圈。</p>
-    <p>技术上支撑这件事的是<b>分校隔离</b>：登录时选学校，全站按 schoolId 过滤，内置了全国 3240 所院校。演示时切换学校，整页数据会跟着变。</p>
+    <h4>第 3 页 · 40 秒</h4>
+    <p>市面上的产品分两类：一类是打卡工具，约束弱、对面是陌生人；一类是校园平台，有同校圈子，但没有约束机制。</p>
+    <p>我们把两边合起来：<b>同校圈子加保证金约束</b>。技术上靠分校隔离实现，登录时选学校，之后大厅、广场只显示本校的数据，内置全国院校库，搜校名或城市就能选。</p>
   </aside>
 </section>
 
 <!-- ================= 4 核心功能 ================= -->
 <section class="slide" data-t="核心功能">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>04</b> / 10</div>
+  <div class="pageno"><b>04</b> / 9</div>
   <div class="head">
     <span class="kicker">核心功能</span>
-    <h1>六个界面，<em>一条完整链路</em></h1>
+    <h1>主要界面，<em>按使用顺序看</em></h1>
   </div>
   <div class="body" style="top:300px">
     <div style="display:flex;gap:30px;justify-content:space-between;align-items:flex-start">
@@ -620,25 +613,19 @@ body.all #hint{display:none}
   </div>
   <div class="foot r" style="left:88px;right:auto">第 4 页为得分页 · 现场演示走这条链路</div>
   <aside class="notes">
-    <h4>第 4 页 · 60 秒</h4>
-    <p>这是我们的六个核心界面，也是一条完整链路。</p>
-    <p><b>01 登录选校</b>：填昵称、搜学校。内置全国 3240 所院校，输入校名或城市实时过滤。</p>
-    <p><b>02 契约大厅</b>：只看本校的契约，可以搜索、按类型筛选。卡片是票据样式：类型标签、倾斜印章、虚线票根。列表有加载骨架屏、空态、错误重试三态。</p>
-    <p><b>03 契约详情</b>：报名走模拟支付弹窗，加入后人数加一；下面有本局进度条，按打卡记录算。</p>
-    <p><b>04 打卡</b>：倒计时环按当天截止时间走，最后十秒变红并脉冲；七天日历显示已打卡的天数。</p>
-    <p><b>05 复活卡</b>：快超时的时候弹出来，花 6.9 元补签一次，保住保证金。</p>
-    <p><b>06 结算三态</b>：全员通关、有人违约、惊险复活，页底有演示开关可以切换。</p>
-    <p>接下来我开模拟器，按这条链路走一遍。</p>
+    <h4>第 4 页 · 50 秒</h4>
+    <p>这是主要界面，按使用顺序看：<b>登录选校</b>填昵称选学校；<b>大厅</b>看本校契约，能搜索筛选；<b>详情</b>看一局契约并报名；<b>打卡</b>有倒计时环和七天日历；快超时可以用<b>复活卡</b>补签；最后<b>结算</b>有三种结果。</p>
+    <p>接下来开模拟器，按这个顺序实际走一遍。</p>
   </aside>
 </section>
 
 <!-- ================= 5 业务流程 ================= -->
 <section class="slide" data-t="业务流程">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>05</b> / 10</div>
+  <div class="pageno"><b>05</b> / 9</div>
   <div class="head">
     <span class="kicker">业务流程</span>
-    <h1>从选校到结算，<em>一条主链三条分支</em></h1>
+    <h1>使用流程：<em>选校到结算</em></h1>
   </div>
   <div class="body" style="top:300px">
 
@@ -743,223 +730,75 @@ body.all #hint{display:none}
   </div>
   <div class="foot">主链四步 · 分支三态</div>
   <aside class="notes">
-    <h4>第 5 页 · 55 秒</h4>
-    <p>这是整体业务流程。主链四步：<b>选校 → 入局 → 打卡 → 结算</b>。</p>
-    <p>选校时把学校和登录态写进本机，冷启动直接进首页，不用再登录一次。入局就是在大厅挑一局、报名、模拟支付冻结保证金。打卡是每天在截止时间前打一次，记录写进本机数据库。最后七天一局结束进结算。</p>
-    <p>结算按结果分三条分支：<b>全员通关</b>，保证金原路退回；<b>有人违约</b>，保证金转为督学服务费，并在本校广场播报；<b>惊险复活</b>，用复活卡补签成功，保证金继续保留。</p>
-    <p>底下是状态机：契约有招募中、进行中、已结束三态；我自己在这一局里有未加入、已加入、已打卡或已错过、已复活四个状态。结算页的三种结果就是由这两个状态组合出来的。</p>
+    <h4>第 5 页 · 50 秒</h4>
+    <p>流程就四步：<b>选校、报名、打卡、结算</b>。选校后学校和登录态存本机，下次打开直接进首页。报名是模拟支付，冻结保证金。每天在截止时间前打卡，记录写进本机数据库。</p>
+    <p>结算分三种：<b>通关</b>保证金原路退回；<b>违约</b>保证金转为督学服务费并在广场播报；<b>复活</b>补签成功，保证金保留。</p>
   </aside>
 </section>
 
 <!-- ================= 6 技术架构 ================= -->
 <section class="slide" data-t="技术架构">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>06</b> / 10</div>
+  <div class="pageno"><b>06</b> / 9</div>
   <div class="head">
     <span class="kicker">技术架构</span>
-    <h1>六层结构，<em>数据只往下流</em></h1>
+    <h1>从上往下看，<em>一层管一件事</em></h1>
   </div>
-  <div class="body" style="top:300px">
-    <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:34px;height:100%">
-
-      <div style="display:flex;flex-direction:column;gap:3px">
-        <div class="card" style="padding:10px 18px;display:flex;align-items:center;gap:18px">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800">pages</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">路由页面</div></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <span class="chip">LoginPage</span><span class="chip">HomePage</span><span class="chip">DetailPage</span><span class="chip">CheckinPage</span><span class="chip">SettlePage</span><span class="chip">PublishPage</span><span class="chip">StatsPage</span>
-            <span class="chip" style="background:var(--paper-deep)">HallContent</span><span class="chip" style="background:var(--paper-deep)">SquareContent</span><span class="chip" style="background:var(--paper-deep)">MineContent</span>
-          </div>
+  <div class="body" style="top:292px">
+    <div style="display:grid;grid-template-columns:1.45fr 1fr;gap:34px;height:100%">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="card" style="padding:20px 26px">
+          <div style="font-size:24px;font-weight:800">① 页面和组件 <span style="color:var(--ink-3);font-size:19px;font-weight:600">pages / components</span></div>
+          <div style="font-size:22px;color:var(--ink-2);line-height:1.55;margin-top:8px">大家看到的界面都在这一层：登录、大厅、详情、打卡、广场。重复用的按钮、卡片、空状态抽成了组件，六个人写页面直接拿来用，不用各写一份。</div>
         </div>
-        <div style="display:flex;justify-content:center"><svg width="20" height="10" viewBox="0 0 20 10"><path d="M10 1V7" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4L10 9L15 4" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-
-        <div class="card" style="padding:10px 18px;display:flex;align-items:center;gap:18px">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800">components</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">自定义组件 ×17</div></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <span class="chip a">PactCard</span><span class="chip a">CountdownRing</span><span class="chip a">CheckinCalendar</span><span class="chip">StatusTag</span><span class="chip">AvatarGroup</span><span class="chip">EmptyView</span><span class="chip">SkeletonList</span><span class="chip">SchoolPicker</span><span class="chip">WeatherChip</span><span class="chip">BodyProfile</span><span class="chip">PrimaryButton</span><span class="chip">GhostButton</span><span class="chip">BackChip</span><span class="chip">SectionTitle</span><span class="chip">JoinPayDialog</span><span class="chip">ReviveDialog</span><span class="chip">Bounce</span>
-          </div>
+        <div class="card" style="padding:20px 26px;border-color:var(--accent);border-width:2.5px;background:#FFFDF8">
+          <div style="font-size:24px;font-weight:800;color:var(--accent)">② 数据仓库 <span style="font-size:19px;font-weight:600">PactStore</span></div>
+          <div style="font-size:22px;color:var(--ink-2);line-height:1.55;margin-top:8px">全 App 的数据都放这一个地方：契约、动态、打卡、收藏。所有页面读同一份数据，改一处全站同步。广场点「记下」只变那一张卡片，就是因为改的是仓库里那一条数据本身。</div>
         </div>
-        <div style="display:flex;justify-content:center"><svg width="20" height="10" viewBox="0 0 20 10"><path d="M10 1V7" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4L10 9L15 4" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-
-        <div class="card" style="padding:10px 18px;display:flex;align-items:center;gap:18px;border-color:var(--accent);border-width:2.5px;background:#FFFDF8">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800;color:var(--accent)">viewmodel</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">唯一数据仓库</div></div>
-          <div style="display:flex;gap:9px;flex-wrap:wrap;align-items:center">
-            <span class="chip on">PactStore</span>
-            <span style="font-size:17px;color:var(--ink-2);line-height:1.45">契约 · 动态 · 打卡标记 · 收藏 · 评论 · 浏览记录，全挂在一个 <span class="path">@Observed</span> 对象上，经 <span class="path">AppStorage</span> 全局共享</span>
-          </div>
+        <div class="card" style="padding:20px 26px">
+          <div style="font-size:24px;font-weight:800">③ 服务层 <span style="color:var(--ink-3);font-size:19px;font-weight:600">service</span></div>
+          <div style="font-size:22px;color:var(--ink-2);line-height:1.55;margin-top:8px">管发网络请求、把服务器返回的数据转成我们能用的格式、分校隔离、履约率、天气。断网时自动用本地数据兜底，页面不白屏。</div>
         </div>
-        <div style="display:flex;justify-content:center"><svg width="20" height="10" viewBox="0 0 20 10"><path d="M10 1V7" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4L10 9L15 4" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-
-        <div class="card" style="padding:10px 18px;display:flex;align-items:center;gap:18px">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800">service</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">业务与数据</div></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <span class="chip">HttpUtil</span><span class="chip">Api</span><span class="chip">Mapper</span><span class="chip">MockData</span><span class="chip">Store</span><span class="chip a">Campus</span><span class="chip">Score</span><span class="chip">Cycle</span><span class="chip">Weather</span><span class="chip">NextUp</span><span class="chip">SchoolCatalog</span>
-          </div>
-        </div>
-        <div style="display:flex;justify-content:center"><svg width="20" height="10" viewBox="0 0 20 10"><path d="M10 1V7" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4L10 9L15 4" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-
-        <div class="card" style="padding:10px 18px;display:flex;align-items:center;gap:18px;background:var(--paper-deep)">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800">model</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">数据模型</div></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <span class="chip">Pact</span><span class="chip">Post</span><span class="chip">User</span><span class="chip">Checkin</span><span class="chip">School</span><span class="chip">RankItem</span>
-          </div>
-        </div>
-        <div style="display:flex;justify-content:center"><svg width="20" height="10" viewBox="0 0 20 10"><path d="M10 1V7" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4L10 9L15 4" stroke="#A49A87" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-
-        <div class="card" style="padding:12px 18px;display:flex;align-items:center;gap:18px;border-style:dashed;border-width:2px;border-color:var(--success);background:#F6FBF8">
-          <div style="width:122px;flex:none"><div style="font-size:22px;font-weight:800;color:var(--success)">server</div><div style="font-size:15px;color:var(--ink-3);margin-top:1px">后端服务</div></div>
-          <div style="display:flex;gap:9px;flex-wrap:wrap;align-items:center">
-            <span class="chip on" style="background:var(--success);border-color:var(--success)">board.py</span>
-            <span style="font-size:17px;color:var(--ink-2);line-height:1.45">Python <span class="path">ThreadingHTTPServer</span> · 端口 80 · JSON 落盘 · 线程锁保证并发写安全<br>读 <span class="path">GET</span> 三个文件，写 <span class="path">POST</span> 六种操作；多台设备看到同一份数据</span>
-          </div>
+        <div class="card" style="padding:20px 26px;border-style:dashed;border-width:2px;border-color:var(--success);background:#F6FBF8">
+          <div style="font-size:24px;font-weight:800;color:var(--success)">④ 服务器 <span style="font-size:19px;font-weight:600">board.py</span></div>
+          <div style="font-size:22px;color:var(--ink-2);line-height:1.55;margin-top:8px">云服务器上跑一个 Python 程序，契约、动态、院校三份数据存在服务器上，App 通过 HTTP 接口同步，换个手机打开看到的是同一份数据。</div>
         </div>
       </div>
-
       <div style="display:flex;flex-direction:column;gap:18px">
         <div class="card" style="padding:24px 26px">
-          <div style="font-size:17px;font-weight:800;color:var(--ink-3);letter-spacing:3px">技术栈</div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
-            <span class="chip on">ArkTS 严格模式</span><span class="chip on">ArkUI 声明式</span><span class="chip on">Stage 模型</span>
-            <span class="chip">API 12 · SDK 5.0.0</span><span class="chip">DevEco Studio 5.0.x</span>
-            <span class="chip a">@kit.NetworkKit</span><span class="chip a">@kit.ArkData</span><span class="chip a">@kit.ArkUI</span><span class="chip a">@kit.CoreFileKit</span>
-          </div>
-          <div style="font-size:17px;font-weight:800;color:var(--ink-3);letter-spacing:3px;margin-top:22px">工程</div>
-          <div style="font-size:19px;color:var(--ink-2);margin-top:12px;line-height:1.9">
-            包名 <span class="path">com.swut.flags</span><br>
-            入口 <span class="path">EntryAbility</span><br>
-            零第三方 UI / 图表 / 动画库<br>
-            明文 HTTP 由 <span class="path">network_config.json</span> 放行
-          </div>
+          <div style="font-size:17px;font-weight:800;color:var(--ink-3);letter-spacing:3px">课堂技术点，都用到了</div>
+          <div style="font-size:21px;color:var(--ink-2);line-height:1.85;margin-top:12px">布局组件 Column / Row / List / Scroll<br>基础组件 Text / TextInput / Button<br>自定义组件 17 个 · 动画（倒计时环、按钮回弹）<br>装饰器 @State / @Prop / @Link / @Observed / @ObjectLink<br>HTTP 请求 · Preferences 和 RDB 数据存储</div>
         </div>
-        <div class="card" style="border-color:var(--accent);border-width:2.5px;background:#FFFDF8;flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 26px">
-          <div style="font-size:17px;font-weight:800;color:var(--accent);letter-spacing:3px">两条设计原则</div>
-          <div style="font-size:21px;font-weight:700;margin-top:14px">一、分校隔离只有一道门</div>
-          <div style="font-size:19px;color:var(--ink-2);margin-top:6px;line-height:1.6">所有"是不是本校"的判断都走 <span class="path">Campus.same()</span>，页面不自己比较学校字段。</div>
-          <div style="font-size:21px;font-weight:700;margin-top:16px">二、数据只认一个仓库</div>
-          <div style="font-size:19px;color:var(--ink-2);margin-top:6px;line-height:1.6">页面不各自请求、各自持有列表；改一处，全站同步。</div>
+        <div class="card" style="padding:24px 26px;flex:1">
+          <div style="font-size:17px;font-weight:800;color:var(--ink-3);letter-spacing:3px">两个取舍，主动说</div>
+          <div style="font-size:21px;font-weight:700;margin-top:14px">没用数据库，用 JSON 文件</div>
+          <div style="font-size:20px;color:var(--ink-2);line-height:1.6;margin-top:6px">数据量小，课程规模够用；接口已经抽象好了，以后换 MySQL 只改服务器，App 不用动。本地存储用的是 RDB 和 Preferences，陆佳豪负责这块。</div>
+          <div style="font-size:21px;font-weight:700;margin-top:16px">没鉴权、HTTP 明文</div>
+          <div style="font-size:20px;color:var(--ink-2);line-height:1.6;margin-top:6px">这是短板，正式上线要上 HTTPS 并加 token 校验，这点我们清楚。</div>
         </div>
       </div>
     </div>
   </div>
-  <div class="foot">pages → components → viewmodel → service → model → server</div>
+  <div class="foot">页面 → 组件 → 数据仓库 → 服务层 → 服务器 · 本页讲 3–4 分钟</div>
   <aside class="notes">
-    <h4>第 6 页 · 55 秒</h4>
-    <p>这是技术架构，从上到下六层：<b>页面、组件、数据仓库、服务、数据模型、后端</b>。</p>
-    <p>最上面是七个路由页面，加上大厅、广场、我的三个 Tab 内容组件。中间是十七个自定义组件，其中契约卡片、倒计时环、打卡日历是三个招牌组件。</p>
-    <p>最关键的是中间这一层 <b>PactStore</b>：契约、动态、打卡标记、收藏、评论、浏览记录全挂在一个 @Observed 对象上，通过 AppStorage 全局共享。页面不各自请求、各自持有列表，改一处全站同步。</p>
-    <p>下面一层是服务：网络封装、接口、JSON 映射、离线兜底数据、本地存储，以及分校隔离、履约率、经期、天气这几个业务模块。</p>
-    <p>再往下是数据模型，最底下是我们自己写的<b>后端服务</b>：一个 Python 的多线程 HTTP 服务，契约、动态、院校三份数据由服务端统一托管，所以多台设备看到的是同一份数据。读是 GET 三个文件，写是 POST 六种操作。</p>
-    <p>整条链路上没有引入任何第三方 UI、图表或动画库，全部 ArkUI 原生。</p>
-  </aside>
-</section>
-
-<!-- ================= 7 技术点覆盖 ================= -->
-<section class="slide" data-t="技术点覆盖">
-  <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>07</b> / 10</div>
-  <div class="head">
-    <span class="kicker">技术点覆盖</span>
-    <h1>作业要求的每一项，<em>都能指到文件</em></h1>
-  </div>
-  <div class="body" style="top:300px">
-    <div class="card" style="padding:0;overflow:hidden;height:100%">
-      <table style="font-size:19px">
-        <thead>
-          <tr style="background:var(--paper-deep)">
-            <th style="width:50px;padding:10px 16px"></th>
-            <th style="width:196px;padding:10px 16px">作业要求</th>
-            <th style="width:500px;padding:10px 16px">我们的落点</th>
-            <th style="padding:10px 16px">代码位置</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">布局组件</td>
-            <td style="padding:10px 16px">Column / Row / Stack / List / Scroll</td>
-            <td style="padding:10px 16px"><span class="path">HomePage.ets:61</span> <span class="path">HallPage.ets:80</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">基础组件</td>
-            <td style="padding:10px 16px">Text / TextInput / Button / Progress</td>
-            <td style="padding:10px 16px"><span class="path">LoginPage.ets:69</span> <span class="path">StatsPage.ets:66</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">选择器组件</td>
-            <td style="padding:10px 16px">DatePicker / TextPicker / PhotoViewPicker</td>
-            <td style="padding:10px 16px"><span class="path">PublishPage.ets:77</span> <span class="path">BodyProfile.ets:77</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">多页面</td>
-            <td style="padding:10px 16px">7 个路由页 + 3 个 Tab 内容视图</td>
-            <td style="padding:10px 16px"><span class="path">main_pages.json</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">自定义组件</td>
-            <td style="padding:10px 16px">17 个，含 2 个 CustomDialog 弹窗</td>
-            <td style="padding:10px 16px"><span class="path">components/*.ets</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">动画</td>
-            <td style="padding:10px 16px">倒计时环 · 印章落下 · 错峰入场 · 按下回弹</td>
-            <td style="padding:10px 16px"><span class="path">CountdownRing.ets:28</span> <span class="path">SettlePage.ets:56</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">状态装饰器</td>
-            <td style="padding:10px 16px">@State / @Prop / @Link / @Observed / @ObjectLink</td>
-            <td style="padding:10px 16px"><span class="path">PactCard.ets:9</span> <span class="path">SquarePage.ets:14</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">跨层与持久化</td>
-            <td style="padding:10px 16px">@Provide / @StorageLink / @Watch / PersistentStorage</td>
-            <td style="padding:10px 16px"><span class="path">HomePage.ets:33</span> <span class="path">EntryAbility.ets:8</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">HTTP 请求</td>
-            <td style="padding:10px 16px">统一封装 · 10 秒超时 · destroy 释放</td>
-            <td style="padding:10px 16px"><span class="path">HttpUtil.ets:10</span> <span class="path">Api.ets:16</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">数据存储</td>
-            <td style="padding:10px 16px">Preferences 存登录态与历史 · RDB 建四张表</td>
-            <td style="padding:10px 16px"><span class="path">Store.ets:46</span></td>
-          </tr>
-          <tr>
-            <td style="padding:10px 16px"><span class="tick">✓</span></td>
-            <td class="k" style="padding:10px 16px">增删改查</td>
-            <td style="padding:10px 16px">发布 / 报名 / 打卡 / 复活 / 点赞 / 删除</td>
-            <td style="padding:10px 16px"><span class="path">Api.ets:62</span> <span class="path">DetailPage.ets:310</span></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-  <div class="foot r" style="left:88px;right:auto">第 7 页为得分页 · 逐条对照作业要求</div>
-  <aside class="notes">
-    <h4>第 7 页 · 55 秒</h4>
-    <p>这一页是技术点覆盖，我们把作业要求逐条对到代码里。</p>
-    <p>布局组件、基础组件、选择器组件都覆盖到了；页面是七个路由页加三个 Tab 视图；自定义组件十七个，其中两个是 CustomDialog 弹窗。</p>
-    <p>动画有倒计时环、结算印章落下、列表错峰入场、按钮按下回弹。状态装饰器五个都用到了，跨层和持久化用 @Provide、@StorageLink、@Watch 和 PersistentStorage。</p>
-    <p>HTTP 统一封装：十秒超时、业务码校验、请求结束 destroy 释放。存储是 Preferences 存登录态和浏览记录，RDB 建了四张表存报名、打卡、收藏、评论。</p>
-    <p>最后一行的增删改查：发布、报名、打卡、复活、点赞、删除，走的都是同一个 <b>Api.push</b>，POST 带完整数据。</p>
+    <h4>第 6 页 · 技术架构 · 照着页面从上往下读</h4>
+    <p>这一页是技术架构，从上往下看，一层管一件事。</p>
+    <p>第一层，页面和组件，就是大家看到的界面：登录、大厅、详情、打卡、广场。重复用的按钮、卡片、空状态抽成了组件，六个人写页面直接拿来用，不用各写一份。</p>
+    <p>第二层，数据仓库 PactStore，这是最关键的一层。全 App 的数据都放这一个地方，契约、动态、打卡、收藏都在里面，所有页面读同一份数据，改一处全站同步。广场点「记下」只变那一张卡片，就是因为改的是仓库里那一条数据本身。</p>
+    <p>第三层，服务层，管发网络请求、把服务器返回的数据转成我们能用的格式，还有分校隔离、履约率、天气。断网时自动用本地数据兜底，页面不白屏。</p>
+    <p>最底下是我们的服务器，云服务器上跑一个 Python 程序，契约、动态、院校三份数据存在服务器上，App 通过 HTTP 接口同步，换个手机打开看到的是同一份数据。</p>
+    <p>课堂上讲的技术点我们都用到了：布局组件、基础组件、自定义组件、动画、装饰器、HTTP 请求、数据存储，右边这张表就是对照。</p>
+    <p>最后说两个取舍。第一，没用数据库，用 JSON 文件，因为数据量小，课程规模够用，接口已经抽象好了，以后换 MySQL 只改服务器。本地存储用的是 RDB 和 Preferences，陆佳豪负责这块。第二，没鉴权、HTTP 明文，这是短板，正式上线要上 HTTPS 并加 token 校验，这点我们清楚。</p>
   </aside>
 </section>
 
 <!-- ================= 8 难点与解决 ================= -->
 <section class="slide" data-t="难点与解决">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>08</b> / 10</div>
+  <div class="pageno"><b>07</b> / 9</div>
   <div class="head">
     <span class="kicker">难点</span>
-    <h1>四个真正卡住我们的地方</h1>
+    <h1>开发中遇到的四个问题</h1>
   </div>
   <div class="body" style="top:280px">
     <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:24px;height:100%">
@@ -1023,23 +862,20 @@ body.all #hint{display:none}
   </div>
   <div class="foot">问题 → 解决 → 效果</div>
   <aside class="notes">
-    <h4>第 8 页 · 60 秒</h4>
-    <p>四个真正卡住我们的难点。</p>
-    <p><b>第一，分校多租户过滤。</b>一开始列表页、榜单、广场各有各的过滤写法，切学校后有的页面刷新、有的不刷新。我们把所有判断收敛到唯一入口 Campus.same()，页面只问它；数据一次拉全量存进仓库，换学校不重新请求。</p>
-    <p><b>第二，倒计时与结算状态机。</b>倒计时跨零点会算错，我们改成按"今天的截止时刻"重算，负值归零。结算三种结果由两个状态字段组合，我们把三态做成可切换的演示开关，颜色、印章、文案全部由同一个 mode 字段驱动，现场可以来回切。</p>
-    <p><b>第三，网络异常兜底。</b>请求层统一 try-catch-finally，任何失败都回落本机数据并提示"已切换离线数据"；JSON 解析单独再包一层，解析失败也回落。断网演示不白屏。</p>
-    <p><b>第四，列表局部刷新。</b>点"记下"时整页重画会跳回顶部。我们把模型改成 @Observed 类，卡片用 @ObjectLink 拿列表里的那一条，改的是这条自己的字段，所以只重画这一张，滚动位置不动。</p>
+    <h4>第 7 页 · 60 秒</h4>
+    <p>开发中遇到四个问题。第一，<b>分校过滤</b>一开始各页写法不一，切换学校有的页不刷新，后来统一走 Campus.same() 一个入口。第二，<b>倒计时跨零点</b>会算错，改成按今天的截止时刻重算。</p>
+    <p>第三，<b>网络异常</b>，请求失败统一回落本地数据并提示，断网演示不白屏。第四，<b>列表局部刷新</b>，点「记下」整页重画会跳回顶部，改成 @Observed 加 @ObjectLink 后只重画那一张。</p>
   </aside>
 </section>
 
-<!-- ================= 9 合规与商业化 ================= -->
-<section class="slide" data-t="合规与商业化">
+<!-- ================= 9 保证金说明 ================= -->
+<section class="slide" data-t="保证金说明">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>09</b> / 10</div>
+  <div class="pageno"><b>08</b> / 9</div>
   <div class="head">
-    <span class="kicker">合规与商业化</span>
-    <h1>钱只走<em>单向</em>，不设奖池</h1>
-    <div class="sub">这一页最容易被追问，我们把口径统一成一句话：我们做的是自律监督服务。</div>
+    <span class="kicker">保证金说明</span>
+    <h1>保证金<em>怎么处理</em></h1>
+    <div class="sub">先说清楚：这是课程作品，支付全部模拟，不产生真实资金流。</div>
   </div>
   <div class="body" style="top:352px">
     <div style="display:grid;grid-template-columns:1.25fr 1fr;gap:34px;height:100%">
@@ -1082,7 +918,7 @@ body.all #hint{display:none}
       <div style="display:flex;flex-direction:column;gap:20px">
         <div class="ticket" style="padding:24px 28px">
           <div style="display:flex;align-items:center;justify-content:space-between">
-            <div style="font-size:27px;font-weight:800">收入来源</div>
+            <div style="font-size:27px;font-weight:800">后续设想</div>
             <span class="sticker" style="font-size:18px">四块</span>
           </div>
           <div class="perf"></div>
@@ -1106,7 +942,7 @@ body.all #hint{display:none}
     <p>这一页讲合规，也是最容易被追问的一页。我们的口径统一成一句话：<b>我们做的是自律监督服务</b>。</p>
     <p>看资金流向：用户交保证金到平台，平台代管，最后原路退回给用户。这是一条单向的往返，<b>用户之间不发生任何资金往来</b>。我们不设奖池，用户之间不分钱。</p>
     <p>三条口径：第一，我们收的是履约保证金，只有"原路退回"和"转为服务费"两种处理；第二，平台不设奖池，收入来自服务费和虚拟道具；第三，本期是课程作品，支付环节全部是模拟支付，不接真实商户号，不产生真实资金流。</p>
-    <p>收入来源有四块：督学服务费、6.9 元的时光复活卡、由周边商家承接的请客券，以及后续可以挂的本地悬赏互助。</p>
+    <p>后续设想有四块：督学服务费、6.9 元的时光复活卡、由周边商家承接的请客券，以及后续可以挂的本地悬赏互助。</p>
     <p>一句话总结产品价值：<b>用损失厌恶对抗拖延，用同校社交压力提升履约率。</b></p>
   </aside>
 </section>
@@ -1114,10 +950,10 @@ body.all #hint{display:none}
 <!-- ================= 10 分工与提交 ================= -->
 <section class="slide" data-t="分工与提交">
   <div class="brand"><i></i>立个 Flag<span>校园自律契约自习室</span></div>
-  <div class="pageno"><b>10</b> / 10</div>
+  <div class="pageno"><b>09</b> / 9</div>
   <div class="head">
     <span class="kicker">分工与提交</span>
-    <h1>六个人，<em>按文件边界切</em></h1>
+    <h1>六个人，<em>一人负责一块</em></h1>
   </div>
   <div class="body" style="top:300px">
     <div style="display:grid;grid-template-columns:1.55fr 1fr;gap:32px;height:100%">
@@ -1135,37 +971,37 @@ body.all #hint{display:none}
           <tbody>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:#fff;background:var(--accent);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">A</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 A</td>
+              <td class="k" style="color:var(--ink-3)">王思懿</td>
               <td>工程骨架 · 网络层 · 院校库<br>分校隔离 · 登录 · 天气 · 首页 · 广场</td>
-              <td><span class="path">EntryAbility</span> <span class="path">HttpUtil</span> <span class="path">Api</span> <span class="path">Store</span> <span class="path">Campus</span> <span class="path">SchoolCatalog</span> <span class="path">LoginPage</span> <span class="path">Weather</span> <span class="path">HomePage</span> <span class="path">SquarePage</span></td>
+              <td><span class="path">EntryAbility</span> <span class="path">HttpUtil</span> <span class="path">Api</span> <span class="path">Campus</span> <span class="path">SchoolCatalog</span> <span class="path">LoginPage</span> <span class="path">Weather</span> <span class="path">HomePage</span> <span class="path">SquarePage</span></td>
             </tr>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:var(--ink);background:var(--paper-deep);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">B</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 B</td>
-              <td>契约大厅 · 搜索筛选<br>票据卡片 · 三态</td>
-              <td><span class="path">HallPage</span> <span class="path">PactCard</span> <span class="path">StatusTag</span> <span class="path">SkeletonList</span> <span class="path">EmptyView</span></td>
+              <td class="k" style="color:var(--ink-3)">陆佳豪</td>
+              <td>契约大厅 · 搜索筛选<br>票据卡片 · 三态 · 数据库存储</td>
+              <td><span class="path">HallPage</span> <span class="path">PactCard</span> <span class="path">StatusTag</span> <span class="path">SkeletonList</span> <span class="path">EmptyView</span> <span class="path">Store</span></td>
             </tr>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:var(--ink);background:var(--paper-deep);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">C</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 C</td>
+              <td class="k" style="color:var(--ink-3)">栾大卫</td>
               <td>契约详情 · 报名弹窗<br>复活卡 · 结算三态</td>
               <td><span class="path">DetailPage</span> <span class="path">JoinPayDialog</span> <span class="path">ReviveDialog</span> <span class="path">SettlePage</span> <span class="path">AvatarGroup</span></td>
             </tr>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:var(--ink);background:var(--paper-deep);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">D</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 D</td>
+              <td class="k" style="color:var(--ink-3)">张龙鑫</td>
               <td>打卡页 · 倒计时环<br>七天日历 · 打卡记录</td>
               <td><span class="path">CheckinPage</span> <span class="path">CountdownRing</span> <span class="path">CheckinCalendar</span></td>
             </tr>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:var(--ink);background:var(--paper-deep);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">E</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 E</td>
+              <td class="k" style="color:var(--ink-3)">赵人杰</td>
               <td>发布契约 · 表单校验<br>保证金与人数档位</td>
               <td><span class="path">PublishPage</span></td>
             </tr>
             <tr>
               <td><span style="font-size:17px;font-weight:800;color:var(--ink);background:var(--paper-deep);width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center">F</span></td>
-              <td class="k" style="color:var(--ink-3)">成员 F</td>
+              <td class="k" style="color:var(--ink-3)">刘尧</td>
               <td>履约率 · 数据看板<br>个人中心 · 经期豁免</td>
               <td><span class="path">Score</span> <span class="path">StatsPage</span> <span class="path">MinePage</span> <span class="path">Cycle</span> <span class="path">BodyProfile</span></td>
             </tr>
@@ -1182,12 +1018,12 @@ body.all #hint{display:none}
           <div style="font-size:18px;color:var(--ink-3);margin-top:10px" class="mono">github.com/hisiyiastra-ctrl/harmonyos-final</div>
           <div class="perf"></div>
           <div style="display:flex;flex-direction:column;gap:12px">
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 A</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--accent);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">8</div></div>
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 B</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:38%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 C</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:38%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 D</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:38%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 E</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:38%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
-            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">成员 F</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:38%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">王思懿</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">8</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">陆佳豪</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">栾大卫</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">张龙鑫</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">赵人杰</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
+            <div style="display:flex;align-items:center;gap:12px"><div style="width:110px;font-size:20px;font-weight:700">刘尧</div><div style="flex:1;height:22px;background:var(--paper-deep);border-radius:11px;overflow:hidden"><div style="width:100%;height:100%;background:var(--sun);border-radius:11px"></div></div><div style="width:34px;text-align:right;font-size:21px;font-weight:800" class="num">3</div></div>
           </div>
           <div style="font-size:18px;color:var(--ink-3);margin-top:16px">统计口径：仓库 <span class="path">main</span> 分支现有提交数，合计 23 条</div>
         </div>
@@ -1206,268 +1042,11 @@ body.all #hint{display:none}
   </div>
   <div class="foot">分工表与仓库提交记录一致</div>
   <aside class="notes">
-    <h4>第 10 页 · 50 秒</h4>
-    <p>最后是分工。我们六个人按文件边界切，谁的文件谁提交，跨文件改动先在群里说一声，这样不会撞车。</p>
-    <p>A 负责工程骨架、网络层、院校库、分校隔离、登录、天气、首页和广场；B 负责契约大厅和票据卡片；C 负责详情、报名弹窗、复活卡和结算；D 负责打卡页、倒计时环和日历；E 负责发布页；F 负责履约率、数据看板、个人中心和经期豁免。</p>
-    <p>代码托管在 GitHub，公开仓库，每一条提交都对应一个模块。分工表和仓库提交记录是对得上的。</p>
-    <p>后续规划有四步：接真实支付沙箱替换模拟支付、后端换数据库替换 JSON 文件、在本校做种子用户内测验证履约率、然后把这套模板复制到周边高校。</p>
-    <p>汇报完毕，请老师提问。</p>
+    <h4>第 9 页 · 50 秒</h4>
+    <p>最后是分工，一人一块，讲界面也按这个分：我讲 LoginPage 登录页，另外负责工程骨架、网络层、首页、广场；陆佳豪讲 HallPage 大厅页，负责数据库存储；栾大卫讲 DetailPage 详情页；张龙鑫讲 CheckinPage 打卡页；赵人杰讲 PublishPage 发布页；刘尧讲 MinePage 我的页。</p>
+    <p>代码在 GitHub 公开仓库，每人都有提交记录，和分工表对得上。汇报完毕，请老师提问。</p>
   </aside>
 </section>
-
-<!-- ================= 附录 A ================= -->
-<section class="slide" data-t="附录A">
-  <div class="brand"><i></i>立个 Flag<span>答辩预案 · 不计入 10 页</span></div>
-  <div class="pageno"><b>A</b> / 附录</div>
-  <div class="head">
-    <span class="kicker g">附录 A</span>
-    <h1>考点一：组件 · 数据类型 · 属性</h1>
-    <div class="sub">老师会翻到某一行问"这行是干嘛的"。下面每一项都能直接答。</div>
-  </div>
-  <div class="body" style="top:320px">
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;height:100%">
-
-      <div class="card" style="display:flex;flex-direction:column">
-        <div style="font-size:19px;font-weight:800;color:var(--accent);letter-spacing:2px">常见组件的作用</div>
-        <div style="display:flex;flex-direction:column;gap:14px;margin-top:18px">
-          <div><div style="font-size:22px;font-weight:800">TextInput</div><div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">单行文本输入框，<span class="path">onChange</span> 拿到输入值。<span class="path">LoginPage.ets:69</span></div></div>
-          <div><div style="font-size:22px;font-weight:800">Column / Row</div><div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">纵向 / 横向线性布局容器，管子组件的排列方向。<span class="path">HomePage.ets:62</span></div></div>
-          <div><div style="font-size:22px;font-weight:800">Stack</div><div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">层叠容器，子组件按 <span class="path">alignContent</span> 叠放。倒计时环就是圆环叠数字。<span class="path">CountdownRing.ets:13</span></div></div>
-          <div><div style="font-size:22px;font-weight:800">List + ForEach</div><div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">List 负责滚动和复用，ForEach 按数组渲染列表项，第三个参数是 key 生成规则。<span class="path">HallPage.ets:80</span></div></div>
-          <div><div style="font-size:22px;font-weight:800">Progress</div><div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">进度条，<span class="path">ProgressType.Ring</span> 是环形。倒计时环和履约率环都用它。</div></div>
-        </div>
-      </div>
-
-      <div class="card" style="display:flex;flex-direction:column">
-        <div style="font-size:19px;font-weight:800;color:var(--accent);letter-spacing:2px">变量数据类型</div>
-        <div style="font-size:19px;color:var(--ink-2);margin-top:14px;line-height:1.6">ArkTS 是静态类型语言，声明时必须写类型。</div>
-        <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px">
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">string</span><span style="font-size:19px;color:var(--ink-2)">文本。<span class="path">title: string = ''</span></span></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">number</span><span style="font-size:19px;color:var(--ink-2)">数值。<span class="path">deposit: number = 0</span></span></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">boolean</span><span style="font-size:19px;color:var(--ink-2)">真假。<span class="path">loaded: boolean = false</span></span></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">null</span><span style="font-size:19px;color:var(--ink-2)">空值，表示"有类型但没值"。</span></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">undefined</span><span style="font-size:19px;color:var(--ink-2)">未定义，变量声明了但没赋值。<span class="path">AppStorage.get</span> 取不到时就是它。</span></div>
-          <div style="display:flex;gap:12px;align-items:baseline"><span class="path" style="flex:none;width:104px">数组</span><span style="font-size:19px;color:var(--ink-2)"><span class="path">Pact[]</span>、<span class="path">string[]</span>，元素类型写在方括号前。</span></div>
-        </div>
-        <div style="flex:1"></div>
-        <div style="background:var(--paper-deep);border-radius:14px;padding:14px 16px;margin-top:16px">
-          <div style="font-size:18px;color:var(--ink-3);font-weight:700">易错点</div>
-          <div style="font-size:19px;color:var(--ink-2);margin-top:6px;line-height:1.6">严格模式禁止 <span class="path">any</span>，对象必须先有 <span class="path">interface</span> 或 <span class="path">class</span>。</div>
-        </div>
-      </div>
-
-      <div class="card" style="display:flex;flex-direction:column">
-        <div style="font-size:19px;font-weight:800;color:var(--accent);letter-spacing:2px">常见属性作用</div>
-        <div style="display:flex;flex-direction:column;gap:13px;margin-top:18px">
-          <div><div style="font-size:21px;font-weight:800">alignItems</div><div style="font-size:19px;color:var(--ink-2);margin-top:3px;line-height:1.55">交叉轴上的对齐方式。Column 里管左右，Row 里管上下。</div></div>
-          <div><div style="font-size:21px;font-weight:800">justifyContent</div><div style="font-size:19px;color:var(--ink-2);margin-top:3px;line-height:1.55">主轴上的分布方式。<span class="path">SpaceBetween</span> 两端对齐，<span class="path">Center</span> 居中。<span class="path">HomePage.ets:322</span></div></div>
-          <div><div style="font-size:21px;font-weight:800">padding / margin</div><div style="font-size:19px;color:var(--ink-2);margin-top:3px;line-height:1.55">padding 是容器内边距（往里挤），margin 是外边距（往外推）。</div></div>
-          <div><div style="font-size:21px;font-weight:800">layoutWeight</div><div style="font-size:19px;color:var(--ink-2);margin-top:3px;line-height:1.55">按权重瓜分父容器剩余空间。同一行里谁大谁占得多。<span class="path">HomePage.ets:162</span></div></div>
-          <div><div style="font-size:21px;font-weight:800">borderRadius</div><div style="font-size:19px;color:var(--ink-2);margin-top:3px;line-height:1.55">圆角。我们只有四档：24 卡片、16 按钮、12 标签、999 胶囊。</div></div>
-        </div>
-        <div style="flex:1"></div>
-        <div style="background:var(--accent-soft);border-radius:14px;padding:14px 16px;margin-top:16px">
-          <div style="font-size:18px;color:var(--accent);font-weight:700">一句话区分</div>
-          <div style="font-size:19px;color:var(--ink-2);margin-top:6px;line-height:1.6">alignItems 管<b>垂直于排列方向</b>的对齐，justifyContent 管<b>顺着排列方向</b>的分布。</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="foot">附录不计入 10 页 · 供答辩现场查阅</div>
-  <aside class="notes">
-    <h4>附录 A · 备用</h4>
-    <p>这一页不用讲，是答辩现场被问到时翻出来看的。</p>
-    <p>组件、数据类型、属性三项都在这。记住两个最容易被问的：<b>Stack 是层叠容器</b>，倒计时环就是圆环叠数字；<b>alignItems 和 justifyContent 的区别</b>是前者管垂直于排列方向的对齐，后者管顺着排列方向的分布。</p>
-  </aside>
-</section>
-
-<!-- ================= 附录 B ================= -->
-<section class="slide" data-t="附录B">
-  <div class="brand"><i></i>立个 Flag<span>答辩预案 · 不计入 10 页</span></div>
-  <div class="pageno"><b>B</b> / 附录</div>
-  <div class="head">
-    <span class="kicker g">附录 B</span>
-    <h1>考点二：装饰器 · 生命周期</h1>
-    <div class="sub">这一页是提问密度最高的，@Component 和 @Builder 的区别一定要能说清。</div>
-  </div>
-  <div class="body" style="top:320px">
-    <div style="display:grid;grid-template-columns:1.35fr 1fr;gap:28px;height:100%">
-
-      <div class="card" style="padding:0;overflow:hidden">
-        <table class="dense">
-          <thead>
-            <tr style="background:var(--paper-deep)">
-              <th style="width:170px">装饰器</th>
-              <th>作用</th>
-              <th style="width:240px">本项目位置</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td class="k mono">@Entry</td><td>标记这是<b>路由入口页面</b>，一个页面文件只能有一个，能被 main_pages.json 跳转</td><td><span class="path">HomePage.ets:21</span></td></tr>
-            <tr><td class="k mono">@Component</td><td>标记这是<b>自定义组件</b>，有独立的 build() 和生命周期</td><td><span class="path">PactCard.ets:6</span></td></tr>
-            <tr><td class="k mono">@Builder</td><td>标记一段<b>可复用的 UI 片段</b>，只是函数，没有自己的状态和生命周期</td><td><span class="path">HomePage.ets:144</span></td></tr>
-            <tr style="background:#FFF7F3"><td class="k" style="color:var(--accent)">两者区别</td><td colspan="2"><b>@Component 是组件</b>：有独立状态、有生命周期、可被外部传参、可复用为标签。<b>@Builder 是函数</b>：只把一段 UI 抽出来少写重复代码，不能有自己的状态，刷新跟着父组件走。</td></tr>
-            <tr><td class="k mono">@State</td><td>组件<b>私有状态</b>，值变化时自动触发本组件重绘</td><td><span class="path">LoginPage.ets:15</span></td></tr>
-            <tr><td class="k mono">@Prop</td><td><b>单向</b>传值：父传子，子改了不影响父。值会拷贝一份</td><td><span class="path">CountdownRing.ets:6</span></td></tr>
-            <tr><td class="k mono">@Link</td><td><b>双向</b>传值：父子同步，改哪边另一边都变。传的时候要写 <span class="path">$变量</span></td><td><span class="path">SchoolPicker.ets:6</span></td></tr>
-            <tr><td class="k mono">@Observed<br>@ObjectLink</td><td>配合使用：类加 <b>@Observed</b>，子组件用 <b>@ObjectLink</b> 接收，实现<b>只刷新这一项</b>而不是整个列表</td><td><span class="path">Pact.ets:3</span><br><span class="path">PactCard.ets:9</span></td></tr>
-            <tr><td class="k mono">@Provide<br>@Consume</td><td><b>跨层级</b>传值：祖先组件 Provide，后代组件 Consume 直接取，不用一层层透传</td><td><span class="path">HomePage.ets:33</span><br><span style="color:var(--danger);font-weight:700">@Consume 本项目未使用</span></td></tr>
-            <tr><td class="k mono">@StorageLink</td><td>与 AppStorage 里的<b>全局变量双向绑定</b>，跨页面共享登录态和数据</td><td><span class="path">HallPage.ets:15</span></td></tr>
-            <tr><td class="k mono">@Watch</td><td>监听状态变化，变化时执行指定回调</td><td><span class="path">StatsPage.ets:16</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="display:flex;flex-direction:column;gap:24px">
-        <div class="card">
-          <div style="font-size:19px;font-weight:800;color:var(--accent);letter-spacing:2px">生命周期</div>
-          <div style="display:flex;flex-direction:column;gap:16px;margin-top:18px">
-            <div>
-              <div style="font-size:22px;font-weight:800">aboutToAppear</div>
-              <div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">组件<b>创建后、build 之前</b>执行一次。用来读路由参数、初始化数据、起定时器。<span class="path">CheckinPage.ets:44</span></div>
-            </div>
-            <div>
-              <div style="font-size:22px;font-weight:800">aboutToDisappear</div>
-              <div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6">组件<b>销毁前</b>执行一次。用来清理定时器、释放资源，避免内存泄漏。<span class="path">CheckinPage.ets:67</span></div>
-            </div>
-            <div>
-              <div style="font-size:22px;font-weight:800">onPageShow</div>
-              <div style="font-size:19px;color:var(--ink-2);margin-top:4px;line-height:1.6"><b>页面每次显示时</b>执行，从别的页面返回也会触发。用来重新计算数据。<span class="path">DetailPage.ets:74</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="card" style="flex:1;background:var(--paper-deep);border-style:dashed">
-          <div style="font-size:19px;font-weight:800;color:var(--ink-3);letter-spacing:2px">一句话区分</div>
-          <div style="font-size:21px;color:var(--ink-2);margin-top:16px;line-height:1.75">
-            <b style="color:var(--ink)">aboutToAppear</b> 只走一次，管初始化；<br>
-            <b style="color:var(--ink)">aboutToDisappear</b> 只走一次，管清理；<br>
-            <b style="color:var(--ink)">onPageShow</b> 每次显示都走，管刷新。
-          </div>
-          <div style="font-size:19px;color:var(--ink-3);margin-top:18px;line-height:1.6">典型搭配：aboutToAppear 里 <span class="path">setInterval</span> 起倒计时，aboutToDisappear 里 <span class="path">clearInterval</span> 停掉。</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="foot">附录不计入 10 页 · 供答辩现场查阅</div>
-  <aside class="notes">
-    <h4>附录 B · 备用</h4>
-    <p>装饰器这一页是提问密度最高的。<b>@Component 和 @Builder 的区别</b>必须能一句话说清：Component 是组件，有独立状态和生命周期；Builder 只是把一段 UI 抽出来复用，不能有自己的状态。</p>
-    <p><b>@Prop 和 @Link 的区别</b>：Prop 单向，子改不影响父；Link 双向，父子同步。</p>
-    <p>如果老师问 @Consume，<b>如实说本项目没有用到</b>，学校名走的是 AppStorage 的 @StorageLink。不要硬编。</p>
-  </aside>
-</section>
-
-<!-- ================= 附录 C ================= -->
-<section class="slide" data-t="附录C">
-  <div class="brand"><i></i>立个 Flag<span>答辩预案 · 不计入 10 页</span></div>
-  <div class="pageno"><b>C</b> / 附录</div>
-  <div class="head">
-    <span class="kicker g">附录 C</span>
-    <h1>考点三：路由 · 网络请求 · 模块导入导出</h1>
-  </div>
-  <div class="body" style="top:300px">
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;height:100%">
-
-      <div class="card" style="display:flex;flex-direction:column;padding:26px 28px">
-        <div style="font-size:17px;font-weight:800;color:var(--accent);letter-spacing:2px">路由跳转</div>
-        <div style="display:flex;flex-direction:column;gap:11px;margin-top:14px">
-          <div>
-            <div style="font-size:19px;font-weight:800">router.pushUrl</div>
-            <div style="font-size:17px;color:var(--ink-2);margin-top:3px;line-height:1.55"><b>压栈跳转</b>，新页面盖在当前页上面，可以返回。目标页必须在 main_pages.json 注册。<span class="path">HallPage.ets:158</span></div>
-          </div>
-          <div>
-            <div style="font-size:19px;font-weight:800">router.replaceUrl</div>
-            <div style="font-size:17px;color:var(--ink-2);margin-top:3px;line-height:1.55"><b>替换跳转</b>，销毁当前页再跳，不能返回。登录成功进首页用它，防止退回登录页。<span class="path">LoginPage.ets:202</span></div>
-          </div>
-          <div>
-            <div style="font-size:19px;font-weight:800">router.back()</div>
-            <div style="font-size:17px;color:var(--ink-2);margin-top:3px;line-height:1.55">返回上一页。<span class="path">BackChip.ets:49</span></div>
-          </div>
-          <div>
-            <div style="font-size:19px;font-weight:800">router.getParams()</div>
-            <div style="font-size:17px;color:var(--ink-2);margin-top:3px;line-height:1.55">在目标页取出跳转时传的参数。<b>只传 id，不传整个对象</b>，详情页拿到 id 再去仓库查。<span class="path">DetailPage.ets:52</span></div>
-          </div>
-        </div>
-        <div style="flex:1"></div>
-        <div style="background:var(--paper-deep);border-radius:12px;padding:11px 14px;margin-top:12px">
-          <div style="font-size:16px;color:var(--ink-3);font-weight:700">另一种写法</div>
-          <div style="font-size:17px;color:var(--ink-2);margin-top:4px;line-height:1.55"><span class="path">this.getUIContext().getRouter().pushUrl()</span> 是新版推荐写法，用法一样。本项目用 <span class="path">@kit.ArkUI</span> 的 <span class="path">router</span>。</div>
-        </div>
-      </div>
-
-      <div class="card" style="display:flex;flex-direction:column;padding:26px 28px">
-        <div style="font-size:17px;font-weight:800;color:var(--accent);letter-spacing:2px">如何发出网络请求</div>
-        <div style="font-size:17px;color:var(--ink-2);margin-top:10px;line-height:1.55">四步：<b>创建 → 发起 → 解析 → 释放</b>。</div>
-        <div style="background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px">
-          <div class="mono" style="font-size:15px;line-height:1.7;color:var(--ink)">
-            <span style="color:var(--ink-3)">// 1 引入</span><br>
-            import { http } from '@kit.NetworkKit';<br>
-            <span style="color:var(--ink-3)">// 2 创建客户端</span><br>
-            const client = http.createHttp();<br>
-            <span style="color:var(--ink-3)">// 3 await 发起，返回 Promise</span><br>
-            const res = await client.request(url, {<br>
-            &nbsp;&nbsp;method: http.RequestMethod.GET,<br>
-            &nbsp;&nbsp;connectTimeout: 10000<br>
-            });<br>
-            <span style="color:var(--ink-3)">// 4 用完必须释放</span><br>
-            client.destroy();
-          </div>
-        </div>
-        <div style="font-size:17px;color:var(--ink-2);margin-top:12px;line-height:1.55">
-          <b style="color:var(--ink)">异常处理</b>：<span class="path">try</span> 包住请求，<span class="path">catch</span> 标记离线，<span class="path">finally</span> 里 <span class="path">destroy()</span> 保证一定释放。断网回落 <span class="path">MockData</span>，页面不白屏。<span class="path">HttpUtil.ets:10</span>
-        </div>
-        <div style="font-size:17px;color:var(--ink-2);margin-top:10px;line-height:1.55">
-          <b style="color:var(--ink)">权限</b>：<span class="path">module.json5</span> 里声明 <span class="path">ohos.permission.INTERNET</span>，否则请求直接失败。明文 HTTP 还要在 <span class="path">network_config.json</span> 里开 <span class="path">cleartextTrafficPermitted</span>。
-        </div>
-        <div style="flex:1"></div>
-        <div style="background:var(--accent-soft);border-radius:12px;padding:11px 14px;margin-top:12px">
-          <div style="font-size:16px;color:var(--accent);font-weight:700">面试常问</div>
-          <div style="font-size:17px;color:var(--ink-2);margin-top:4px;line-height:1.55"><b>为什么 destroy 必须写</b>：不释放会占用连接句柄，页面反复进出后耗尽。</div>
-        </div>
-      </div>
-
-      <div class="card" style="display:flex;flex-direction:column;padding:26px 28px">
-        <div style="font-size:17px;font-weight:800;color:var(--accent);letter-spacing:2px">模块导入与导出</div>
-        <div style="font-size:17px;color:var(--ink-2);margin-top:10px;line-height:1.55">一个文件就是一个模块。要给别的文件用必须先 <b>export</b>；要用别人的必须先 <b>import</b>。</div>
-        <div style="display:flex;flex-direction:column;gap:11px;margin-top:14px">
-          <div>
-            <div style="font-size:18px;font-weight:800">导出 export</div>
-            <div class="mono" style="font-size:15px;background:var(--paper);border:1.5px solid var(--line);border-radius:11px;padding:9px 12px;margin-top:5px;line-height:1.65">export class Campus {<br>&nbsp;&nbsp;static same(a: string, b: string) {}<br>}</div>
-          </div>
-          <div>
-            <div style="font-size:18px;font-weight:800">具名导入</div>
-            <div class="mono" style="font-size:15px;background:var(--paper);border:1.5px solid var(--line);border-radius:11px;padding:9px 12px;margin-top:5px;line-height:1.65">import { Campus } from './Campus';</div>
-          </div>
-          <div>
-            <div style="font-size:18px;font-weight:800">默认导入</div>
-            <div class="mono" style="font-size:15px;background:var(--paper);border:1.5px solid var(--line);border-radius:11px;padding:9px 12px;margin-top:5px;line-height:1.65">export default class EntryAbility<br>import EntryAbility from './EntryAbility'</div>
-          </div>
-          <div>
-            <div style="font-size:18px;font-weight:800">系统 Kit 导入</div>
-            <div class="mono" style="font-size:15px;background:var(--paper);border:1.5px solid var(--line);border-radius:11px;padding:9px 12px;margin-top:5px;line-height:1.65">import { http } from '@kit.NetworkKit';<br>import { router } from '@kit.ArkUI';</div>
-          </div>
-        </div>
-        <div style="flex:1"></div>
-        <div style="background:var(--accent-soft);border-radius:12px;padding:11px 14px;margin-top:12px">
-          <div style="font-size:16px;color:var(--accent);font-weight:700">区别</div>
-          <div style="font-size:17px;color:var(--ink-2);margin-top:4px;line-height:1.55">一个文件可以有多个 <b>export</b>，但只能有一个 <b>export default</b>。具名导入要加花括号，默认导入不用。</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="foot">附录不计入 10 页 · 供答辩现场查阅</div>
-  <aside class="notes">
-    <h4>附录 C · 备用</h4>
-    <p>路由、网络请求、模块导入导出三项。</p>
-    <p>路由记住三个区别：<b>pushUrl 压栈能返回，replaceUrl 替换不能返回，getParams 取参数</b>。传参只传 id，不传整个对象。</p>
-    <p>网络请求四步：创建、发起、解析、释放。<b>destroy() 一定要写</b>，写在 finally 里保证一定执行。</p>
-    <p>导入导出记住：一个文件可以有多个 export，但只能有一个 export default；具名导入要加花括号，默认导入不用。</p>
-  </aside>
-</section>
-
-</div></div>
-
-<div id="hint">← → 翻页　·　N 显示讲稿　·　A 全部平铺（截图用）　·　F 全屏</div>
 
 <script>
 (function(){
